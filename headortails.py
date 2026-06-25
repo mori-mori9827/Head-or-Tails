@@ -15,3 +15,7 @@ for i in range(1,4):
         tails += 1
 
 print(f"Heads: {heads}, Tails: {tails}")
+if Heads > tails:
+    print(f"You won!")
+else:
+    print(f"You lost")
