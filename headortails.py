@@ -1,5 +1,9 @@
 import random
 
+print("Who are you?")
+name = input("> ")
+print(f"Hello, {name}!")
+
 heads = 0
 tails = 0
 
@@ -9,13 +13,13 @@ for i in range(1,4):
     result = random.choice(["Heads","Tails"])
     print(f"Round {i}: {result}")
 
-    if result == Heads:
+    if result == "Heads":
         heads += 1
     else:
         tails += 1
 
 print(f"Heads: {heads}, Tails: {tails}")
-if Heads > tails:
-    print(f"You won!")
+if heads > tails:
+    print(f"{name} won!")
 else:
-    print(f"You lost")
+    print(f"{name} lost")
